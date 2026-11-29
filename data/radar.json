@@ -1,6 +1,24 @@
 {
-  "atualizado_em": "2026-11-28",
+  "atualizado_em": "2026-11-29",
   "itens": [
+    {
+      "data": "2026-11-27",
+      "area": "Trabalhista",
+      "titulo": "Fim da escala 6x1: empregadores devem informar novas jornadas no eSocial até 15/01/2027",
+      "resumo": "Com a Emenda Constitucional 141/2026 valendo a partir de 16/12/2026, a jornada máxima cai de 44 para 42 horas semanais, com dois dias de descanso. O eSocial terá novos códigos de jornada a partir de 1º/12 e o empregador deve revisar os contratos ativos e enviar o evento S-2206 até 15/01/2027, mesmo para quem já folga dois dias.",
+      "quem_e_afetado": "Empregadores e empresas com funcionários",
+      "fonte": "eSocial",
+      "link": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro"
+    },
+    {
+      "data": "2026-11-27",
+      "area": "Trabalhista",
+      "titulo": "Fim da escala 6x1: empregador doméstico deve atualizar o contrato de todos os empregados no eSocial",
+      "resumo": "O empregador doméstico precisa alterar os dados contratuais de todos os empregados no eSocial Doméstico, informando os dias de trabalho, os dois dias de folga e os horários, com total semanal de até 42 horas. O prazo final para a atualização é 15/01/2027.",
+      "quem_e_afetado": "Empregadores domésticos",
+      "fonte": "eSocial",
+      "link": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregador-domestico-precisa-atualizar-o-contrato-de-todos-os-empregados-no-esocial"
+    },
     {
       "data": "2026-11-27",
       "area": "Federal",
@@ -180,24 +198,6 @@
       "quem_e_afetado": "Contribuintes com Selo Confia ou Sintonia",
       "fonte": "Receita Federal",
       "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/contribuintes-com-selo-confia-e-sintonia-podem-regularizar-pendencias-sem-multa-de-mora"
-    },
-    {
-      "data": "2026-10-29",
-      "area": "Reforma Tributária",
-      "titulo": "Receita lembra: opção pelo regime regular do IBS e da CBS vai até 30/10 e não será prorrogada",
-      "resumo": "A Receita Federal informou que mais de 1 milhão de contribuintes já fizeram a opção pelo regime regular do IBS e da CBS e que o prazo termina em 30 de outubro de 2026, sem prorrogação. Quem fez a opção e quiser mudar de ideia pode cancelá-la até 20 de dezembro de 2026.",
-      "quem_e_afetado": "Empresas que ainda não definiram o regime do IBS e da CBS",
-      "fonte": "Receita Federal",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/mais-de-1-milhao-de-contribuintes-ja-optaram-pelo-regime-regular-do-ibs-e-da-cbs"
-    },
-    {
-      "data": "2026-10-29",
-      "area": "Reforma Tributária",
-      "titulo": "Cooperativas: Receita e CGIBS discutem prorrogar até 30/11 a opção pelo regime específico",
-      "resumo": "Receita Federal e Comitê Gestor do IBS discutem estender até 30 de novembro de 2026 o prazo de opção das cooperativas pelo regime específico da CBS e do IBS; a mudança ainda depende de formalização. A opção é feita no Portal de Serviços da Receita e só vale depois do envio da lista de associados com a data de admissão de cada um.",
-      "quem_e_afetado": "Sociedades cooperativas",
-      "fonte": "Receita Federal",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/receita-federal-e-cgibs-discutem-ampliacao-do-prazo-de-opcao-pelo-regime-especifico-da-cbs-e-do-ibs-para-as-cooperativas-ate-30-de-novembro"
     }
   ]
 }
