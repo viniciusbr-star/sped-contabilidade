@@ -1,6 +1,33 @@
 {
-  "atualizado_em": "2026-12-01",
+  "atualizado_em": "2026-12-02",
   "itens": [
+    {
+      "data": "2026-12-02",
+      "area": "Reforma Tributária",
+      "titulo": "Ato conjunto regulamenta o Programa Nacional de Conformidade Tributária (PNCT) para 2027",
+      "resumo": "Receita Federal e Comitê Gestor do IBS definiram regras que dão segurança a quem age de boa-fé no primeiro ano de cobrança de IBS e CBS. Contribuintes entram automaticamente no programa, devem responder às comunicações do Fisco no prazo e podem indicar o contador para recebê-las. As regras valem até 31/12/2027.",
+      "quem_e_afetado": "Empresas e demais contribuintes de IBS e CBS",
+      "fonte": "Receita Federal",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria"
+    },
+    {
+      "data": "2026-12-01",
+      "area": "Reforma Tributária",
+      "titulo": "Receita libera inscrição no CNPJ para pessoas físicas com atividade econômica (PFAE)",
+      "resumo": "Já está disponível a primeira versão da inscrição de pessoas físicas com atividade econômica, voltada às exigências de CBS e IBS, e a inscrição de produtor rural pessoa física foi ampliada para todos os estados. A inscrição tem finalidade cadastral e fiscal e não transforma a pessoa em empresa. A baixa cadastral está prevista para março de 2027.",
+      "quem_e_afetado": "Profissionais autônomos e produtores rurais pessoas físicas",
+      "fonte": "Receita Federal",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf"
+    },
+    {
+      "data": "2026-12-01",
+      "area": "Federal",
+      "titulo": "Consulta pública sobre produtos da Zona Franca de Manaus e alíquotas do IPI a partir de 2027",
+      "resumo": "A Receita abriu consulta sobre listas preliminares de produtos que podem continuar sujeitos ao IPI em 2027 por terem industrialização incentivada na Zona Franca de Manaus. As contribuições podem ser enviadas de 1º a 9 de dezembro de 2026 pelo formulário da Receita.",
+      "quem_e_afetado": "Indústrias, empresas da Zona Franca de Manaus e profissionais tributários",
+      "fonte": "Receita Federal",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-e-aliquotas-do-ipi-a-partir-de-2027"
+    },
     {
       "data": "2026-11-27",
       "area": "Trabalhista",
