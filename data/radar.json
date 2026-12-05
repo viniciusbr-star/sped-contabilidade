@@ -1,6 +1,24 @@
 {
-  "atualizado_em": "2026-12-04",
+  "atualizado_em": "2026-12-05",
   "itens": [
+    {
+      "data": "2026-12-04",
+      "area": "Reforma Tributária",
+      "titulo": "Nota Técnica da NF-e flexibiliza regras iniciais da Reforma Tributária",
+      "resumo": "A Receita divulgou nota técnica que amplia exceções e tolerâncias na validação da NF-e nesta fase inicial de CBS e IBS, como em devoluções e notas de crédito e débito. Validações mais rígidas ficam para etapas posteriores. Quem emite nota fiscal deve acompanhar as orientações do seu sistema emissor.",
+      "quem_e_afetado": "Empresas emissoras de NF-e",
+      "fonte": "Receita Federal",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria"
+    },
+    {
+      "data": "2026-12-03",
+      "area": "Reforma Tributária",
+      "titulo": "Prazo de opção de cooperativas pelo regime específico do IBS/CBS vai até 15/12",
+      "resumo": "Por decisão judicial, o prazo para as cooperativas optarem pelo regime específico do IBS e da CBS para 2027 foi prorrogado para 15 de dezembro de 2026. A opção é feita no Portal de Serviços da Receita, com envio da relação de associados.",
+      "quem_e_afetado": "Cooperativas",
+      "fonte": "Receita Federal",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs"
+    },
     {
       "data": "2026-12-03",
       "area": "Federal",
@@ -216,15 +234,6 @@
       "quem_e_afetado": "Pessoas físicas, MEI e empresas com dívidas tributárias",
       "fonte": "Ministério da Fazenda / Receita Federal",
       "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-divulga-calculadora-para-apoiar-contribuintes-na-analise-de-opcoes-de-transacao-tributaria"
-    },
-    {
-      "data": "2026-11-04",
-      "area": "Federal",
-      "titulo": "Portaria PGFN/RFB 740/2026 detalha o perdão das dívidas do MEI vencidas até 13/10/2026",
-      "resumo": "A PGFN esclareceu as regras do perdão das contribuições mensais (DAS) do MEI vencidas até 13 de outubro de 2026, previsto na LC 238/2026. Não é preciso pedir nada: o cancelamento será automático a partir de 1º de janeiro de 2027, mas é necessário manter os pagamentos em dia. ICMS e ISS cobrados na mesma guia não estão incluídos.",
-      "quem_e_afetado": "Microempreendedores individuais (MEI)",
-      "fonte": "PGFN",
-      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-esclarece-regras-sobre-perdao-de-dividas-tributarias-para-meis"
     }
   ]
 }
