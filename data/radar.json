@@ -1,6 +1,15 @@
 {
-  "atualizado_em": "2026-12-06",
+  "atualizado_em": "2026-12-07",
   "itens": [
+    {
+      "data": "2026-12-07",
+      "area": "Federal",
+      "titulo": "Contribuinte pode pedir retirada de pauta de julgamento na DRJ entre 20/12 e 20/01",
+      "resumo": "Com base na Lei Complementar 227/2026, quem tem processo administrativo fiscal incluído em pauta de sessão de julgamento da DRJ nesse período pode manter o julgamento, com sustentação oral, ou pedir que ele ocorra em sessão posterior. O pedido deve ser feito em até 5 dias após a publicação da pauta no Diário Oficial da União, por formulário próprio.",
+      "quem_e_afetado": "Contribuintes com processos fiscais em julgamento",
+      "fonte": "Receita Federal",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/contribuinte-podera-solicitar-retirada-de-pauta-de-processo-incluido-em-sessao-de-julgamento-para-o-periodo-entre-20-de-dezembro-e-20-de-janeiro"
+    },
     {
       "data": "2026-12-04",
       "area": "Reforma Tributária",
