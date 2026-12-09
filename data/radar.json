@@ -1,6 +1,24 @@
 {
-  "atualizado_em": "2026-12-08",
+  "atualizado_em": "2026-12-09",
   "itens": [
+    {
+      "data": "2026-12-08",
+      "area": "Federal",
+      "titulo": "Portaria RFB 767/2026 amplia a transação tributária no contencioso administrativo",
+      "resumo": "A Receita ampliou a negociação simplificada para débitos em discussão administrativa entre R$ 1 milhão e R$ 10 milhões e passou a aceitar créditos reconhecidos por decisão judicial definitiva como forma de pagamento. A notícia não informa prazos de adesão.",
+      "quem_e_afetado": "Contribuintes com débitos em discussão administrativa",
+      "fonte": "Receita Federal",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/transacao-tributaria-receita-federal-amplia-opcoes-de-negociacao-de-debitos-e-simplifica-procedimentos"
+    },
+    {
+      "data": "2026-12-07",
+      "area": "Reforma Tributária",
+      "titulo": "NFS-e nacional ganha novo modelo com campos de IBS e CBS desde 7/12",
+      "resumo": "O novo modelo da nota de serviço nacional inclui campos do Simples Nacional, locações e condomínios, e a Calculadora de Tributos calcula IBS e CBS na emissão pelo portal. Até o fim de 2026 notas sem essas informações não são rejeitadas, mas já contam como desconformidade. Quem usa programa próprio deve confirmar com o fornecedor se ele foi atualizado.",
+      "quem_e_afetado": "Empresas e profissionais que emitem NFS-e, inclusive MEI",
+      "fonte": "Receita Federal",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria"
+    },
     {
       "data": "2026-12-07",
       "area": "Federal",
