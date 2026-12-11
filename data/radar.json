@@ -1,6 +1,15 @@
 {
-  "atualizado_em": "2026-12-10",
+  "atualizado_em": "2026-12-11",
   "itens": [
+    {
+      "data": "2026-12-08",
+      "area": "Federal",
+      "titulo": "Consulta pública sobre IRPF mínimo e dividendos é prorrogada até 13/12",
+      "resumo": "A Receita estendeu de 9 para 13 de dezembro o prazo para enviar sugestões à minuta de instrução normativa que regulamenta a tributação mínima de altas rendas e a tributação de lucros e dividendos (Lei 15.270/2025). A minuta está no portal Brasil Participativo e as contribuições seguem por e-mail, de preferência em PDF.",
+      "quem_e_afetado": "Pessoas físicas de alta renda, sócios e empresas que distribuem lucros",
+      "fonte": "Receita Federal",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-prazo-da-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos"
+    },
     {
       "data": "2026-12-08",
       "area": "Federal",
@@ -9,6 +18,15 @@
       "quem_e_afetado": "Contribuintes com débitos em discussão administrativa",
       "fonte": "Receita Federal",
       "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/transacao-tributaria-receita-federal-amplia-opcoes-de-negociacao-de-debitos-e-simplifica-procedimentos"
+    },
+    {
+      "data": "2026-12-07",
+      "area": "Federal",
+      "titulo": "IN RFB 2.352/2026 unifica regras para pedir regimes especiais e benefícios fiscais",
+      "resumo": "A nova instrução normativa, em vigor desde 4/12, padroniza como empresas pedem regimes especiais e benefícios fiscais administrados pela Receita. Os pedidos são digitais, analisados de forma manual ou automática, e a Receita buscará dados já existentes em bases do governo para reduzir a documentação exigida.",
+      "quem_e_afetado": "Empresas e profissionais que usam regimes ou benefícios fiscais",
+      "fonte": "Receita Federal",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-padroniza-procedimentos-para-habilitacao-a-regimes-especiais-e-beneficios-fiscais"
     },
     {
       "data": "2026-12-07",
@@ -111,15 +129,6 @@
     },
     {
       "data": "2026-11-27",
-      "area": "Federal",
-      "titulo": "Receita abre consulta pública sobre tributação mínima de altas rendas e de lucros e dividendos",
-      "resumo": "A Receita Federal colocou em consulta pública a minuta de uma instrução normativa que regulamenta a tributação mínima de pessoas físicas com renda anual acima de R$ 600 mil e a tributação de lucros e dividendos distribuídos. Contribuições podem ser enviadas de 27 de novembro a 9 de dezembro de 2026, pelo formulário eletrônico da Receita.",
-      "quem_e_afetado": "Pessoas físicas de alta renda, sócios e empresas que distribuem lucros e dividendos",
-      "fonte": "Receita Federal",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos"
-    },
-    {
-      "data": "2026-11-27",
       "area": "Reforma Tributária",
       "titulo": "Receita e CGIBS esclarecem quais condomínios precisarão emitir documento fiscal",
       "resumo": "Em regra, o condomínio edilício não é contribuinte de IBS e CBS. A emissão de documento fiscal só será exigida se o condomínio optar pelo regime regular ou se as taxas dos condôminos forem menos de 80% da receita total, e então apenas para essas outras atividades, como aluguel de espaços. Uma NFS-e nacional simplificada está sendo adaptada para esses casos.",
@@ -182,15 +191,6 @@
       "link": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/comunicados/nota-orientativa-simplifica-recolhimento-do-fgts-sobre-o-13o-salario-nas-rescisoes"
     },
     {
-      "data": "2026-11-17",
-      "area": "Trabalhista",
-      "titulo": "Nota Orientativa FGTS Digital 12/2026 esclarece recolhimento do FGTS em processos trabalhistas",
-      "resumo": "A nota atualiza as regras para recolher FGTS devido em condenações e acordos trabalhistas: desde 1º de maio de 2026 o recolhimento é feito pelo FGTS Digital, com declaração prévia no evento S-2500 do eSocial. Pagar o FGTS direto ao trabalhador não substitui o depósito na conta vinculada.",
-      "quem_e_afetado": "Empregadores com acordos ou condenações trabalhistas",
-      "fonte": "Ministério do Trabalho e Emprego",
-      "link": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/comunicados/nova-nota-orientativa-esclarece-recolhimento-do-fgts-em-processos-trabalhistas"
-    },
-    {
       "data": "2026-11-19",
       "area": "Reforma Tributária",
       "titulo": "Receita, CGIBS e CFC vão orientar contadores sobre destaque de CBS e IBS em notas",
@@ -200,15 +200,6 @@
       "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-cgibs-e-cfc-vao-orientar-mais-de-25-mil-profissionais-da-contabilidade-sobre-destaque-de-cbs-ibs-em-documentos-fiscais"
     },
     {
-      "data": "2026-11-17",
-      "area": "Reforma Tributária",
-      "titulo": "Receita divulga documentação da API do RAD, para recolhimento de CBS como adquirente",
-      "resumo": "Foi publicada a documentação técnica da futura API que permitirá consultar recolhimentos de CBS feitos pelo comprador e gerar o DARF correspondente. A API ainda não está em funcionamento; ambientes de teste e cronograma serão informados depois. Interessa principalmente a fornecedores de sistemas.",
-      "quem_e_afetado": "Empresas e fornecedores de sistemas de gestão",
-      "fonte": "Receita Federal",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/virando-a-chave-para-a-reforma-tributaria-api-para-emissao-do-rad-ja-esta-disponivel"
-    },
-    {
       "data": "2026-11-18",
       "area": "Reforma Tributária",
       "titulo": "Receita atualiza números das opções pelo Simples Nacional e pelo regime regular do IBS/CBS",
@@ -216,6 +207,24 @@
       "quem_e_afetado": "Empresas que fizeram opção pelo Simples Nacional ou pelo regime regular do IBS e da CBS",
       "fonte": "Receita Federal",
       "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/a-receita-federal-divulga-a-atualizacao-dos-numeros-referentes-as-solicitacoes-de-opcao-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs"
+    },
+    {
+      "data": "2026-11-17",
+      "area": "Trabalhista",
+      "titulo": "Nota Orientativa FGTS Digital 12/2026 esclarece recolhimento do FGTS em processos trabalhistas",
+      "resumo": "A nota atualiza as regras para recolher FGTS devido em condenações e acordos trabalhistas: desde 1º de maio de 2026 o recolhimento é feito pelo FGTS Digital, com declaração prévia no evento S-2500 do eSocial. Pagar o FGTS direto ao trabalhador não substitui o depósito na conta vinculada.",
+      "quem_e_afetado": "Empregadores com acordos ou condenações trabalhistas",
+      "fonte": "Ministério do Trabalho e Emprego",
+      "link": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/comunicados/nova-nota-orientativa-esclarece-recolhimento-do-fgts-em-processos-trabalhistas"
+    },
+    {
+      "data": "2026-11-17",
+      "area": "Reforma Tributária",
+      "titulo": "Receita divulga documentação da API do RAD, para recolhimento de CBS como adquirente",
+      "resumo": "Foi publicada a documentação técnica da futura API que permitirá consultar recolhimentos de CBS feitos pelo comprador e gerar o DARF correspondente. A API ainda não está em funcionamento; ambientes de teste e cronograma serão informados depois. Interessa principalmente a fornecedores de sistemas.",
+      "quem_e_afetado": "Empresas e fornecedores de sistemas de gestão",
+      "fonte": "Receita Federal",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/virando-a-chave-para-a-reforma-tributaria-api-para-emissao-do-rad-ja-esta-disponivel"
     },
     {
       "data": "2026-11-16",
