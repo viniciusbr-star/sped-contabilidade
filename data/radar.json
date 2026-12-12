@@ -1,6 +1,15 @@
 {
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-12",
   "itens": [
+    {
+      "data": "2026-12-11",
+      "area": "Reforma Tributária",
+      "titulo": "Ambiente Beta da CBS será fechado em 14/12; Piloto segue disponível para testes",
+      "resumo": "A Receita Federal fecha em 14 de dezembro o ambiente Beta da CBS para limpar as bases e preparar a operação oficial, que começa em janeiro de 2027. Quem transmite DeRE ou documentos fiscais continua enviando, mas não verá atualizações no Beta até a virada do ano. O ambiente de Produção Restrita (Piloto) continua aberto para testes.",
+      "quem_e_afetado": "Empresas, contadores e desenvolvedores que testam a CBS",
+      "fonte": "Receita Federal",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-do-consumo-ambiente-beta-da-cbs-sera-fechado-a-partir-de-14-de-dezembro-para-preparar-entrada-em-producao"
+    },
     {
       "data": "2026-12-08",
       "area": "Federal",
@@ -252,15 +261,6 @@
       "quem_e_afetado": "Empresas que solicitaram a opção pelo Simples Nacional para 2027",
       "fonte": "Receita Federal",
       "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/processamento-final-das-solicitacoes-de-opcao-pelo-simples-nacional-para-2027"
-    },
-    {
-      "data": "2026-11-11",
-      "area": "Reforma Tributária",
-      "titulo": "Receita e parceiros detalham cronograma da Reforma Tributária para 2027 e programa de conformidade",
-      "resumo": "A Receita Federal e o Comitê Gestor do IBS apresentaram os próximos passos da transição: ambiente-piloto aberto a todos os contribuintes em novembro, normas complementares conjuntas até o início de dezembro e módulo de ajuste assistido em dezembro. Quem agir de boa-fé, sem omitir dados, não será punido por dúvidas fundamentadas durante a transição; algumas exigências de documentos fiscais foram adiadas para março de 2027.",
-      "quem_e_afetado": "Empresas em geral e seus contadores",
-      "fonte": "Ministério da Fazenda / Receita Federal",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-orgaos-parceiros-detalham-proximos-passos-da-reforma-tributaria"
     }
   ]
 }
