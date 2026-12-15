@@ -1,6 +1,24 @@
 {
-  "atualizado_em": "2026-12-14",
+  "atualizado_em": "2026-12-15",
   "itens": [
+    {
+      "data": "2026-12-14",
+      "area": "Reforma Tributária",
+      "titulo": "IN RFB 2.355/2026 permite usar saldo de crédito de PIS/Cofins para pagar CBS",
+      "resumo": "Empresas com saldo credor de PIS/Pasep e Cofins não cumulativos em 31/12/2026 poderão usá-lo para abater a CBS, mas só depois de apresentar o Pedido de Utilização de Créditos (PUC) pelo PER/DCOMP. Créditos não incluídos no pedido ainda podem ser pedidos em restituição pelas regras atuais. A notícia não informa prazo para o PUC.",
+      "quem_e_afetado": "Empresas com saldo de crédito de PIS/Pasep e Cofins",
+      "fonte": "Receita Federal",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs"
+    },
+    {
+      "data": "2026-12-14",
+      "area": "Reforma Tributária",
+      "titulo": "Ato Conjunto RFB/CGIBS 12/2026 reúne regras de 18 documentos fiscais eletrônicos",
+      "resumo": "Receita e Comitê Gestor do IBS juntaram em um só ato as regras de emissão e de eventos (como cancelamento) de documentos como NF-e, NFC-e, NFS-e e CT-e. Não mudam alíquotas nem a incidência dos tributos. A padronização nacional dos prazos de cancelamento só vale a partir de 1º/01/2028.",
+      "quem_e_afetado": "Empresas emissoras de documentos fiscais eletrônicos e contadores",
+      "fonte": "Receita Federal",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos"
+    },
     {
       "data": "2026-12-11",
       "area": "Reforma Tributária",
