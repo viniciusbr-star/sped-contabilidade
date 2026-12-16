@@ -1,6 +1,33 @@
 {
-  "atualizado_em": "2026-12-15",
+  "atualizado_em": "2026-12-16",
   "itens": [
+    {
+      "data": "2026-12-15",
+      "area": "Federal",
+      "titulo": "Prazo para cancelar opção pelo Simples Nacional e pelo regime regular de IBS/CBS termina em 20/12",
+      "resumo": "Microempresas e empresas de pequeno porte têm até domingo, 20/12/2026, para cancelar a opção pelo Simples Nacional em 2027 ou pelo regime regular de IBS e CBS (Simples híbrido). O cancelamento não pode ser desfeito e as duas opções são independentes. Quem quer manter as escolhas não precisa fazer nada.",
+      "quem_e_afetado": "Empresas que optaram pelo Simples Nacional ou pelo regime regular de IBS/CBS para 2027",
+      "fonte": "Receita Federal",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro"
+    },
+    {
+      "data": "2026-12-15",
+      "area": "Reforma Tributária",
+      "titulo": "Receita cria página sobre o CNPJ técnico de pessoas físicas, obrigatório a partir de 1º/01/2027",
+      "resumo": "A página reúne explicações, perguntas e respostas e um guia interativo (Preciso de CNPJ?) sobre a inscrição de pessoas físicas com certas atividades econômicas, exigida para fins de IBS e CBS. A inscrição não transforma a pessoa em empresa. A obrigação vale só nas hipóteses previstas na legislação.",
+      "quem_e_afetado": "Pessoas físicas com atividade econômica, como autônomos e produtores rurais",
+      "fonte": "Receita Federal",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-pagina-para-orientar-pessoas-fisicas-sobre-o-cnpj-tecnico"
+    },
+    {
+      "data": "2026-12-15",
+      "area": "Federal",
+      "titulo": "Receita divulga documentação da nova API do PGDAS-D, disponível a partir de 1º/02/2027",
+      "resumo": "Foi publicada a documentação técnica da nova API do PGDAS-D, o programa do Simples Nacional, que passa a usar uma nova classificação de atividades econômicas. A API começa a valer em 1º/02/2027, para declarações de janeiro de 2027. Interessa principalmente a desenvolvedores e contadores; empresas podem perguntar ao fornecedor do sistema sobre a adaptação.",
+      "quem_e_afetado": "Empresas do Simples Nacional, contadores e fornecedores de sistemas",
+      "fonte": "Receita Federal",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d"
+    },
     {
       "data": "2026-12-14",
       "area": "Reforma Tributária",
