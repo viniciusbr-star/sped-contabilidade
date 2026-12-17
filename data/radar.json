@@ -1,6 +1,15 @@
 {
-  "atualizado_em": "2026-12-16",
+  "atualizado_em": "2026-12-17",
   "itens": [
+    {
+      "data": "2026-12-15",
+      "area": "Reforma Tributária",
+      "titulo": "Ato Conjunto RFB/CGIBS 15/2026 amplia prazos de pagamento de CBS e IBS em 2027",
+      "resumo": "Para os períodos de janeiro a outubro de 2027, o pagamento será em duas etapas: um valor estimado até o último dia útil do mês seguinte e o saldo definitivo com prazo maior. Quem quitar o saldo integral no primeiro prazo fica dispensado de calcular o valor estimado. O ato muda só prazos e procedimentos, não alíquotas.",
+      "quem_e_afetado": "Empresas contribuintes de CBS e IBS e contadores",
+      "fonte": "Receita Federal",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027"
+    },
     {
       "data": "2026-12-15",
       "area": "Federal",
@@ -288,15 +297,6 @@
       "quem_e_afetado": "Empresas e fornecedores de sistemas de gestão",
       "fonte": "Receita Federal",
       "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/virando-a-chave-para-a-reforma-tributaria-api-para-emissao-do-rad-ja-esta-disponivel"
-    },
-    {
-      "data": "2026-11-16",
-      "area": "Reforma Tributária",
-      "titulo": "Receita publica no GitHub o código da Calculadora de Tributos da CBS (Portaria Cotec 342/2026)",
-      "resumo": "A Receita Federal abriu ao público o código-fonte da Calculadora de Tributos, usada para calcular a CBS. Empresas e fornecedores de sistemas podem usar a mesma lógica de cálculo nos programas de emissão de notas e gestão. Quem usa software de terceiros pode perguntar ao fornecedor se ele já adotou a ferramenta.",
-      "quem_e_afetado": "Empresas e fornecedores de sistemas de gestão",
-      "fonte": "Receita Federal",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria"
     }
   ]
 }
