@@ -1,6 +1,24 @@
 {
-  "atualizado_em": "2026-12-17",
+  "atualizado_em": "2026-12-18",
   "itens": [
+    {
+      "data": "2026-12-17",
+      "area": "Reforma Tributária",
+      "titulo": "Produtor rural pessoa física pode pedir CNPJ em todo o país e optar pelo regime regular de IBS/CBS",
+      "resumo": "O serviço de inscrição no CNPJ do produtor rural pessoa física, antes só em São Paulo e Alagoas, agora vale para todo o país. Em regra, são contribuintes obrigatórios os produtores com receita anual a partir de R$ 3,6 milhões; os demais podem optar voluntariamente pelo regime regular no Portal Nacional de Tributação de Bens e Serviços. O CNPJ não transforma o produtor em pessoa jurídica.",
+      "quem_e_afetado": "Produtores rurais pessoas físicas",
+      "fonte": "Receita Federal",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-esclarece-regras-cadastrais-para-produtores-rurais-de-sao-paulo-e-alagoas"
+    },
+    {
+      "data": "2026-12-17",
+      "area": "Federal",
+      "titulo": "IN RFB 2.353/2026 amplia a lista de benefícios fiscais a informar na Dirbi e inclui a CBS",
+      "resumo": "A lista de benefícios tributários da Dirbi passou de 173 para 211 itens e a declaração passa a abranger também a CBS. Os 38 novos itens são obrigatórios a partir da apuração de janeiro de 2027, com entrega até 20 de março de 2027. Quem usa benefícios fiscais deve conferir com o contador se eles estão na lista.",
+      "quem_e_afetado": "Empresas que usam benefícios tributários",
+      "fonte": "Receita Federal",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-lista-de-beneficios-tributarios-da-dirbi"
+    },
     {
       "data": "2026-12-15",
       "area": "Reforma Tributária",
@@ -279,24 +297,6 @@
       "quem_e_afetado": "Empresas que fizeram opção pelo Simples Nacional ou pelo regime regular do IBS e da CBS",
       "fonte": "Receita Federal",
       "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/a-receita-federal-divulga-a-atualizacao-dos-numeros-referentes-as-solicitacoes-de-opcao-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs"
-    },
-    {
-      "data": "2026-11-17",
-      "area": "Trabalhista",
-      "titulo": "Nota Orientativa FGTS Digital 12/2026 esclarece recolhimento do FGTS em processos trabalhistas",
-      "resumo": "A nota atualiza as regras para recolher FGTS devido em condenações e acordos trabalhistas: desde 1º de maio de 2026 o recolhimento é feito pelo FGTS Digital, com declaração prévia no evento S-2500 do eSocial. Pagar o FGTS direto ao trabalhador não substitui o depósito na conta vinculada.",
-      "quem_e_afetado": "Empregadores com acordos ou condenações trabalhistas",
-      "fonte": "Ministério do Trabalho e Emprego",
-      "link": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/comunicados/nova-nota-orientativa-esclarece-recolhimento-do-fgts-em-processos-trabalhistas"
-    },
-    {
-      "data": "2026-11-17",
-      "area": "Reforma Tributária",
-      "titulo": "Receita divulga documentação da API do RAD, para recolhimento de CBS como adquirente",
-      "resumo": "Foi publicada a documentação técnica da futura API que permitirá consultar recolhimentos de CBS feitos pelo comprador e gerar o DARF correspondente. A API ainda não está em funcionamento; ambientes de teste e cronograma serão informados depois. Interessa principalmente a fornecedores de sistemas.",
-      "quem_e_afetado": "Empresas e fornecedores de sistemas de gestão",
-      "fonte": "Receita Federal",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/virando-a-chave-para-a-reforma-tributaria-api-para-emissao-do-rad-ja-esta-disponivel"
     }
   ]
 }
