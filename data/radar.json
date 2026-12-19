@@ -1,6 +1,15 @@
 {
-  "atualizado_em": "2026-12-18",
+  "atualizado_em": "2026-12-19",
   "itens": [
+    {
+      "data": "2026-12-18",
+      "area": "Reforma Tributária",
+      "titulo": "Receita publica cartilha de perguntas e respostas sobre a CBS e esclarece boatos",
+      "resumo": "A cartilha explica o que muda em 2027, com a CBS substituindo PIS e Cofins (alíquota de referência de 10,4% em 2027 e IBS de 0,1%), e como ficam autônomos, MEI e empresas do Simples Nacional. Também esclarece que a CBS não incide sobre Pix ou salário, que itens da cesta básica têm alíquota zero e que não existe cadastro pago para o cashback. Desconfie de mensagens que peçam senhas ou pagamentos em nome da Receita.",
+      "quem_e_afetado": "Empresas, autônomos, MEI e pessoas físicas",
+      "fonte": "Ministério da Fazenda / Receita Federal",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria"
+    },
     {
       "data": "2026-12-17",
       "area": "Reforma Tributária",
@@ -288,15 +297,6 @@
       "quem_e_afetado": "Empresas emissoras de notas fiscais eletrônicas e contadores",
       "fonte": "Receita Federal",
       "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-cgibs-e-cfc-vao-orientar-mais-de-25-mil-profissionais-da-contabilidade-sobre-destaque-de-cbs-ibs-em-documentos-fiscais"
-    },
-    {
-      "data": "2026-11-18",
-      "area": "Reforma Tributária",
-      "titulo": "Receita atualiza números das opções pelo Simples Nacional e pelo regime regular do IBS/CBS",
-      "resumo": "A Receita informou que houve 657.355 solicitações de opção pelo Simples Nacional para 2027 (376.551 deferidas e 280.804 indeferidas) e 1.090.080 pelo regime regular do IBS e da CBS. Quem quiser desistir de uma dessas opções pode pedir o cancelamento até 20 de dezembro de 2026.",
-      "quem_e_afetado": "Empresas que fizeram opção pelo Simples Nacional ou pelo regime regular do IBS e da CBS",
-      "fonte": "Receita Federal",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/a-receita-federal-divulga-a-atualizacao-dos-numeros-referentes-as-solicitacoes-de-opcao-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs"
     }
   ]
 }
