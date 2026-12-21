@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-20",
+  "atualizado_em": "2026-12-21",
   "itens": [
     {
       "data": "2026-12-18",
@@ -270,15 +270,6 @@
       "quem_e_afetado": "Pessoas físicas com restituição pendente",
       "fonte": "Receita Federal",
       "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-nesta-segunda-feira-23"
-    },
-    {
-      "data": "2026-11-20",
-      "area": "Reforma Tributária",
-      "titulo": "Receita amplia acesso ao ambiente de testes (Piloto) da CBS para empresas de todo o país",
-      "resumo": "O acesso ao Piloto da CBS deixa de depender de indicação por entidades ou de pedido prévio e passa a valer para empresas que cumpram os requisitos operacionais da Receita. No Piloto é possível testar serviços sem gerar documentos com validade jurídica. Para usar, a empresa precisa dar procuração digital aos seus representantes no serviço correspondente.",
-      "quem_e_afetado": "Empresas e fornecedores de sistemas de gestão",
-      "fonte": "Receita Federal",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-amplia-acesso-ao-ambiente-de-producao-restrita-do-piloto-da-cbs"
     }
   ]
 }
