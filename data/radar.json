@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24",
+  "atualizado_em": "2026-12-25",
   "itens": [
     {
       "data": "2026-12-24",
@@ -261,24 +261,6 @@
       "quem_e_afetado": "Empresas do Simples Nacional e seus contadores",
       "fonte": "Receita Federal",
       "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-realiza-live-sobre-o-novo-pgdas-no-contexto-da-reforma-tributaria"
-    },
-    {
-      "data": "2026-11-24",
-      "area": "Federal",
-      "titulo": "Receita reenviará mensagens da Caixa Postal que não ficaram visíveis entre 9 e 11/11",
-      "resumo": "Uma falha pontual fez com que algumas mensagens enviadas entre 9/11 (11h29) e 11/11 (16h20) gerassem aviso, mas não aparecessem para consulta. A Receita informou que vai reenviar essas mensagens. Vale acompanhar a Caixa Postal do e-CAC nos próximos dias.",
-      "quem_e_afetado": "Contribuintes com Caixa Postal da Receita",
-      "fonte": "Receita Federal",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comunicado-2013-regularizacao-do-envio-de-mensagens-pela-caixa-postal"
-    },
-    {
-      "data": "2026-11-24",
-      "area": "Federal",
-      "titulo": "Resolução CGSN 196/2026 atualiza regras do Simples Nacional para a Reforma Tributária",
-      "resumo": "O Comitê Gestor do Simples Nacional publicou novas regras para a entrada gradual de IBS e CBS a partir de 2027, com mudanças na apuração e na repartição dos tributos. A receita passa a ser reconhecida, em regra, na emissão da nota, e quem vende a órgãos públicos deve identificar essas receitas nas declarações. Valores do regime de caixa não recebidos até 31/12/2026 entram na apuração de dezembro de 2026.",
-      "quem_e_afetado": "Empresas do Simples Nacional (ME e EPP)",
-      "fonte": "Receita Federal",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria"
     }
   ]
 }
