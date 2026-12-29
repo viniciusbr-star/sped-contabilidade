@@ -1,6 +1,15 @@
 {
-  "atualizado_em": "2026-12-28",
+  "atualizado_em": "2026-12-29",
   "itens": [
+    {
+      "data": "2026-12-28",
+      "area": "Federal",
+      "titulo": "Fazenda divulga primeira avaliação da tributação das remessas internacionais",
+      "resumo": "O Ministério da Fazenda publicou o primeiro relatório sobre os efeitos da tributação simplificada de encomendas do exterior. Até 4/12/2026, 97,35% das remessas foram declaradas no Remessa Conforme. O relatório diz que ainda não há dados suficientes para concluir sobre empregos e preços, e um debate público está previsto para a segunda quinzena de fevereiro de 2027.",
+      "quem_e_afetado": "Pessoas físicas e empresas que compram do exterior",
+      "fonte": "Receita Federal / Ministério da Fazenda",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-divulga-primeira-avaliacao-dos-efeitos-economicos-da-tributacao-de-remessas-internacionais"
+    },
     {
       "data": "2026-12-24",
       "area": "Reforma Tributária",
